@@ -1,0 +1,55 @@
+.sleep-horizon__language {
+    float: right;
+    margin-left: 1rem;
+    font-size: 0.875rem;
+}
+
+.sleep-horizon h2 {
+    margin: 0 0 1rem;
+    font-size: clamp(1.25rem, 3vw, 1.75rem);
+    line-height: 1.2;
+}
+
+.sleep-horizon__section {
+    margin-top: clamp(2rem, 6vw, 4rem);
+    padding-top: 0.75rem;
+    border-top: 1px solid var(--steel);
+}
+
+.sleep-horizon h3 {
+    margin: 1.75rem 0 0.5rem;
+    font-size: 1.125rem;
+    line-height: 1.3;
+}
+
+.sleep-horizon ul {
+    margin: 0 0 1rem;
+    padding-left: 1.25rem;
+    color: var(--muted);
+}
+
+.sleep-horizon li + li {
+    margin-top: 0.5rem;
+}
+
+.sleep-horizon strong {
+    color: var(--text);
+}
+
+.sleep-horizon__summary {
+    margin-top: 1.75rem;
+    padding: 0.875rem;
+    border: 1px solid var(--rule);
+    background: var(--panel);
+}
+
+.sleep-horizon__summary ul {
+    margin-bottom: 0;
+}
+
+.sleep-horizon .sleep-horizon__note {
+    margin: 2rem 0 0;
+    padding-top: 0.75rem;
+    border-top: 1px solid var(--rule);
+    font-size: 0.875rem;
+}

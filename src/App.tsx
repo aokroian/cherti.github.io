@@ -4,6 +4,8 @@ import Contact from "./Pages/Contact/Contact";
 import Games from "./Pages/Games/Games";
 import Home from "./Pages/Home/Home";
 import Privacy from "./Pages/Privacy/Privacy";
+import SleepHorizon from "./Pages/SleepHorizon/SleepHorizon";
+import SleepHorizonRu from "./Pages/SleepHorizon/SleepHorizonRu";
 import Team from "./Pages/Team/Team";
 import Navbar from "./components/Navbar/Navbar";
 import { notFoundTitle, siteRoutes } from "./routes";
@@ -15,6 +17,8 @@ const pages: Record<(typeof siteRoutes)[number]["path"], ComponentType> = {
     "/games": Games,
     "/contact": Contact,
     "/privacy": Privacy,
+    "/sleep-horizon": SleepHorizon,
+    "/sleep-horizon/ru": SleepHorizonRu,
 };
 
 function NotFound() {
@@ -52,6 +56,11 @@ export default function App() {
             main.current?.focus({ preventScroll: true });
         }
     }, [pathname, title]);
+
+    // The browser looks for the hash target before React has rendered it.
+    useEffect(() => {
+        document.getElementById(window.location.hash.slice(1))?.scrollIntoView();
+    }, []);
 
     return (
         <>

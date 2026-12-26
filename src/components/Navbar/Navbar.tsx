@@ -1,8 +1,8 @@
 import { Link } from "react-router-dom";
-import { siteRoutes } from "../../routes";
+import { menuRoutes } from "../../routes";
 import "./Navbar.css";
 
-const [home, ...navigation] = siteRoutes;
+const [home, ...navigation] = menuRoutes;
 
 export default function Navbar({ activePath }: { activePath?: string }) {
     return (
